@@ -1,0 +1,19 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+}
+.introduction {
+    background-color: #f4f4f9;
+    color: #1f5fff;
+}
+.introduction img {
+    width: 320px;
+}
+.heading-2 {
+    color: #1e90ff;
+}
+.p1 {
+    color: red;
+}
+
+

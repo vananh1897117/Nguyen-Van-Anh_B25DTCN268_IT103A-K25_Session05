@@ -1,0 +1,16 @@
+body {
+    background-color: #f4f4f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header {
+    text-align: center;
+    line-height: 60%;
+}
+.heading-1 {
+    color: #1e90ff;
+}
+.style {
+    letter-spacing: 2px;
+}
+
+

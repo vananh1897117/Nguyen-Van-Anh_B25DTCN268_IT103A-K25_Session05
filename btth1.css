@@ -1,0 +1,37 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f9ff;
+}
+.header {
+    background-color: #0284c7;
+    text-align: center;
+    color: white;
+}
+.title {
+    text-transform: uppercase;
+}
+.heading {
+    font-size: 24px;
+    color: #0369a1;
+}
+.text-strong {
+    color: #33c2f5;
+}
+.service-item {
+    list-style: none;
+}
+.note {
+    color: #bf1c1c;
+}
+.link {
+    color: #1d4ed8;
+    font-weight: 600;
+}
+.footer {
+    font-size: 200%;
+    letter-spacing: 1px;
+    background-color: #0284c7;
+    text-align: center;
+    color: white;
+    line-height: 50px;
+}
